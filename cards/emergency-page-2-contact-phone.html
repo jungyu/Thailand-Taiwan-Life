@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>緊急模組｜Page 2（聯絡人 + 打電話）</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @page { size: A4 portrait; margin: 8mm; }
+    :root {
+      --card-w: 90mm; --card-h: 50mm; --gap-x: 6mm; --gap-y: 4mm;
+      --page-w: 210mm; --page-h: 297mm;
+    }
+    html, body {
+      margin: 0; padding: 0; background: #f5f5f5;
+      -webkit-print-color-adjust: exact; print-color-adjust: exact;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    }
+    .page {
+      width: calc(var(--page-w) - 16mm);
+      min-height: calc(var(--page-h) - 16mm);
+      margin: 0 auto; background: #fff;
+    }
+    .sheet {
+      display: grid;
+      grid-template-columns: repeat(2, var(--card-w));
+      grid-template-rows: repeat(5, var(--card-h));
+      gap: var(--gap-y) var(--gap-x);
+      justify-content: center; align-content: start;
+    }
+    .card {
+      width: var(--card-w); height: var(--card-h);
+      box-sizing: border-box; overflow: hidden;
+      border: 0.3mm solid #d1d5db; border-radius: 3mm; background: #fff;
+    }
+    .thai { font-family: "Noto Sans Thai", "Tahoma", sans-serif; }
+
+    .topbar { height: 3mm; }
+    .bar-contact { background: #f472b6; }  /* 桃粉：聯絡人 */
+    .bar-phone { background: #c084fc; }    /* 紫粉：電話/通訊 */
+    .bar-support { background: #ec4899; }  /* 玫瑰粉：尋找支援 */
+
+    .badge {
+      border-radius: 999px; padding: 1px 8px;
+      font-size: 10px; line-height: 1.4; font-weight: 700; white-space: nowrap;
+    }
+    .badge-contact { background:#fce7f3; color:#be185d; border:1px solid #f9a8d4; }
+    .badge-phone { background:#f3e8ff; color:#7e22ce; border:1px solid #d8b4fe; }
+    .badge-support { background:#fdf2f8; color:#be123c; border:1px solid #f9a8d4; }
+
+    .legend-chip {
+      display:inline-flex; align-items:center; gap:6px;
+      font-size:12px; color:#334155; margin-right:12px; margin-bottom:6px;
+    }
+    .legend-dot { width:12px; height:12px; border-radius:999px; display:inline-block; }
+
+    @media print {
+      body { background:#fff; }
+      .page { width:auto; min-height:auto; margin:0; }
+      .no-print { display:none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="no-print max-w-6xl mx-auto px-6 py-5 text-sm text-slate-700">
+    <h1 class="text-2xl font-bold mb-2">緊急模組｜Page 2（聯絡人 + 打電話）</h1>
+    <p class="mb-2">色紙：淡粉。這一頁聚焦在聯絡仲介、管理員、老闆、家人，以及借電話、代撥電話、手機沒電等情境。</p>
+    <div class="mb-2">
+      <span class="legend-chip"><span class="legend-dot" style="background:#f472b6"></span>聯絡人</span>
+      <span class="legend-chip"><span class="legend-dot" style="background:#c084fc"></span>電話／通訊</span>
+      <span class="legend-chip"><span class="legend-dot" style="background:#ec4899"></span>尋找支援</span>
+    </div>
+    <p>列印建議：A4 直式、100% 比例、關閉頁首頁尾、開啟背景圖形。</p>
+  </div>
+
+  <main class="page">
+    <section class="sheet">
+
+      <!-- 1 請幫我聯絡我的仲介 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-contact"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.08em] text-slate-500 uppercase font-semibold">請幫我聯絡我的仲介 / ช่วยติดต่อเอเจนซี่ของฉันให้หน่อย</div>
+                <span class="badge badge-contact">聯絡人</span>
+              </div>
+              <div class="thai text-[14px] font-bold mt-2">ช่วยติดต่อเอเจนซี่ของฉันให้หน่อย</div>
+              <div class="thai text-[13px] mt-1">ฉันต้องการให้คุณช่วยโทรหาหรือติดต่อเอเจนซี่</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[14px] font-semibold">請幫我聯絡我的仲介</div><div class="text-[12px]">請打給仲介或幫我找仲介</div></div>
+              <div class="text-xl">📞</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2 請幫我打電話給管理員 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-contact"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.08em] text-slate-500 uppercase font-semibold">請幫我打電話給管理員 / ช่วยโทรหาผู้จัดการให้ฉันหน่อย</div>
+                <span class="badge badge-contact">聯絡人</span>
+              </div>
+              <div class="thai text-[14px] font-bold mt-2">ช่วยโทรหาผู้จัดการให้ฉันหน่อย</div>
+              <div class="thai text-[13px] mt-1">ฉันต้องการติดต่อผู้จัดการหรือหัวหน้างาน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[14px] font-semibold">請幫我打電話給管理員</div><div class="text-[12px]">請聯絡工廠管理員</div></div>
+              <div class="text-xl">🏭</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3 請幫我聯絡老闆 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-contact"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.10em] text-slate-500 uppercase font-semibold">請幫我聯絡老闆 / ช่วยติดต่อเจ้านายให้ฉันหน่อย</div>
+                <span class="badge badge-contact">聯絡人</span>
+              </div>
+              <div class="thai text-[15px] font-bold mt-2">ช่วยติดต่อเจ้านายให้ฉันหน่อย</div>
+              <div class="thai text-[13px] mt-1">ฉันต้องการคุยกับนายจ้างหรือเจ้านาย</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">請幫我聯絡老闆</div><div class="text-[12px]">請幫我找老闆</div></div>
+              <div class="text-xl">👨‍💼</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4 請幫我找會說泰文的人 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-support"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.06em] text-slate-500 uppercase font-semibold">請幫我找會說泰文的人 / ช่วยหาคนที่พูดภาษาไทยได้ให้ฉัน</div>
+                <span class="badge badge-support">支援</span>
+              </div>
+              <div class="thai text-[14px] font-bold mt-2">ช่วยหาคนที่พูดภาษาไทยได้ให้ฉัน</div>
+              <div class="thai text-[13px] mt-1">ฉันต้องการคนที่สื่อสารภาษาไทยได้</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[14px] font-semibold">請幫我找會說泰文的人</div><div class="text-[12px]">請幫我找翻譯或會泰文的人</div></div>
+              <div class="text-xl">🗣️</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5 可以幫我打電話嗎 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-phone"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.10em] text-slate-500 uppercase font-semibold">可以幫我打電話嗎 / ช่วยโทรให้ฉันได้ไหม</div>
+                <span class="badge badge-phone">電話</span>
+              </div>
+              <div class="thai text-[16px] font-bold mt-2">ช่วยโทรให้ฉันได้ไหม</div>
+              <div class="thai text-[13px] mt-1">ช่วยใช้โทรศัพท์โทรออกให้ฉันหน่อย</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">可以幫我打電話嗎</div><div class="text-[12px]">請幫我撥電話</div></div>
+              <div class="text-xl">📲</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6 可以借我電話嗎 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-phone"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.10em] text-slate-500 uppercase font-semibold">可以借我電話嗎 / ขอยืมโทรศัพท์ได้ไหม</div>
+                <span class="badge badge-phone">電話</span>
+              </div>
+              <div class="thai text-[16px] font-bold mt-2">ขอยืมโทรศัพท์ได้ไหม</div>
+              <div class="thai text-[13px] mt-1">ฉันอยากยืมโทรศัพท์เพื่อโทรออก</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">可以借我電話嗎</div><div class="text-[12px]">我想借電話用一下</div></div>
+              <div class="text-xl">📱</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 7 我手機沒電了 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-phone"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">我手機沒電了 / โทรศัพท์ฉันแบตหมด</div>
+                <span class="badge badge-phone">通訊</span>
+              </div>
+              <div class="thai text-[16px] font-bold mt-2">โทรศัพท์ฉันแบตหมด</div>
+              <div class="thai text-[13px] mt-1">ฉันใช้โทรศัพท์ไม่ได้เพราะแบตหมด</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">我手機沒電了</div><div class="text-[12px]">請幫我找充電或代聯絡</div></div>
+              <div class="text-xl">🔋</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 8 我需要充電 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-phone"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">我需要充電 / ฉันต้องชาร์จโทรศัพท์</div>
+                <span class="badge badge-phone">通訊</span>
+              </div>
+              <div class="thai text-[16px] font-bold mt-2">ฉันต้องชาร์จโทรศัพท์</div>
+              <div class="thai text-[13px] mt-1">ช่วยบอกฉันว่าที่ไหนชาร์จได้</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">我需要充電</div><div class="text-[12px]">請幫我找充電的地方</div></div>
+              <div class="text-xl">🔌</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 9 我需要聯絡家人 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-contact"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.10em] text-slate-500 uppercase font-semibold">我需要聯絡家人 / ฉันต้องติดต่อครอบครัว</div>
+                <span class="badge badge-contact">聯絡人</span>
+              </div>
+              <div class="thai text-[16px] font-bold mt-2">ฉันต้องติดต่อครอบครัว</div>
+              <div class="thai text-[13px] mt-1">ช่วยฉันโทรหาหรือส่งข้อความหาครอบครัว</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">我需要聯絡家人</div><div class="text-[12px]">請幫我聯絡家人</div></div>
+              <div class="text-xl">👨‍👩‍👧</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 10 請幫我看這個電話號碼 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-support"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.06em] text-slate-500 uppercase font-semibold">請幫我看這個電話號碼 / ช่วยดูเบอร์โทรนี้ให้ฉันหน่อย</div>
+                <span class="badge badge-support">支援</span>
+              </div>
+              <div class="thai text-[14px] font-bold mt-2">ช่วยดูเบอร์โทรนี้ให้ฉันหน่อย</div>
+              <div class="thai text-[13px] mt-1">ช่วยอ่านหรือโทรออกตามเบอร์นี้ให้ฉัน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[14px] font-semibold">請幫我看這個電話號碼</div><div class="text-[12px]">請幫我讀或撥這個號碼</div></div>
+              <div class="text-xl">🔢</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </main>
+</body>
+</html>

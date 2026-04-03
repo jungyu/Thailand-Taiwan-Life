@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>交通模組 v2｜第1頁</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 8mm;
+    }
+
+    :root {
+      --card-w: 90mm;
+      --card-h: 50mm;
+      --gap-x: 6mm;
+      --gap-y: 4mm;
+      --page-w: 210mm;
+      --page-h: 297mm;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    }
+
+    .page {
+      width: calc(var(--page-w) - 16mm);
+      min-height: calc(var(--page-h) - 16mm);
+      margin: 0 auto;
+      padding: 0;
+      box-sizing: border-box;
+      background: white;
+    }
+
+    .sheet {
+      display: grid;
+      grid-template-columns: repeat(2, var(--card-w));
+      grid-template-rows: repeat(5, var(--card-h));
+      gap: var(--gap-y) var(--gap-x);
+      justify-content: center;
+      align-content: start;
+    }
+
+    .card {
+      width: var(--card-w);
+      height: var(--card-h);
+      box-sizing: border-box;
+      position: relative;
+      overflow: hidden;
+      border: 0.3mm solid #d1d5db;
+      border-radius: 3mm;
+      background: white;
+    }
+
+    .thai {
+      font-family: "Noto Sans Thai", "Tahoma", sans-serif;
+    }
+
+    .topbar {
+      height: 3mm;
+    }
+
+    .bar-destination { background: #8b5cf6; }
+    .bar-train-type { background: #3b82f6; }
+    .bar-action { background: #f97316; }
+
+    .badge {
+      border-radius: 999px;
+      padding: 1px 8px;
+      font-size: 10px;
+      line-height: 1.4;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .badge-destination {
+      background: #f3e8ff;
+      color: #6d28d9;
+      border: 1px solid #d8b4fe;
+    }
+
+    .badge-train-type {
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #93c5fd;
+    }
+
+    .badge-action {
+      background: #fff7ed;
+      color: #c2410c;
+      border: 1px solid #fdba74;
+    }
+
+    .legend-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      color: #334155;
+      margin-right: 12px;
+      margin-bottom: 6px;
+    }
+
+    .legend-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 999px;
+      display: inline-block;
+    }
+
+    @media print {
+      body { background: white; }
+      .page {
+        width: auto;
+        min-height: auto;
+        margin: 0;
+      }
+      .no-print { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="no-print max-w-6xl mx-auto px-6 py-5 text-sm text-slate-700">
+    <h1 class="text-2xl font-bold mb-2">交通模組 v2｜第 1 頁</h1>
+    <p class="mb-2">色紙：鵝黃。此頁為交通核心句型卡，可與後續車站卡、車種卡組合使用。</p>
+    <div class="mb-2">
+      <span class="legend-chip"><span class="legend-dot" style="background:#8b5cf6"></span>目的地</span>
+      <span class="legend-chip"><span class="legend-dot" style="background:#3b82f6"></span>車種</span>
+      <span class="legend-chip"><span class="legend-dot" style="background:#f97316"></span>動作／站內功能</span>
+    </div>
+    <p>列印建議：A4 直式、100% 比例、關閉頁首頁尾、開啟背景圖形。</p>
+  </div>
+
+  <main class="page">
+    <section class="sheet">
+
+      <article class="card shadow-sm">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-destination"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.18em] text-slate-500 uppercase font-semibold">目的地 / จุดหมายปลายทาง</div>
+                <span class="badge badge-destination">目的地</span>
+              </div>
+              <div class="thai text-[18px] font-bold leading-tight text-slate-900 mt-2">จุดหมายปลายทาง</div>
+              <div class="thai text-[13px] font-semibold leading-snug text-slate-800 mt-1">ฉันจะไปที่นี่</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold text-slate-900">目的地</div>
+                <div class="text-[12px] text-slate-700">我要去這裡</div>
+              </div>
+              <div class="text-xl">🎯</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card shadow-sm">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-train-type"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.18em] text-slate-500 uppercase font-semibold">火車 / รถไฟ</div>
+                <span class="badge badge-train-type">車種</span>
+              </div>
+              <div class="thai text-[18px] font-bold leading-tight text-slate-900 mt-2">ฉันจะขึ้นรถไฟ</div>
+              <div class="thai text-[13px] font-semibold leading-snug text-slate-800 mt-1">ช่วยบอกฉันว่าต้องไปทางไหน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold text-slate-900">我要搭火車</div>
+                <div class="text-[12px] text-slate-700">請告訴我應該往哪裡走</div>
+              </div>
+              <div class="text-xl">🚆</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card shadow-sm">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-train-type"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.18em] text-slate-500 uppercase font-semibold">高鐵 / รถไฟความเร็วสูง</div>
+                <span class="badge badge-train-type">車種</span>
+              </div>
+              <div class="thai text-[15px] font-bold leading-tight text-slate-900 mt-2">ฉันจะขึ้นรถไฟความเร็วสูง</div>
+              <div class="thai text-[13px] font-semibold leading-snug text-slate-800 mt-1">ช่วยบอกทางไปสถานีให้หน่อยได้ไหม</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold text-slate-900">我要搭高鐵</div>
+                <div class="text-[12px] text-slate-700">請告訴我高鐵站怎麼走</div>
+              </div>
+              <div class="text-xl">🚄</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card shadow-sm">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-train-type"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.18em] text-slate-500 uppercase font-semibold">捷運 / MRT</div>
+                <span class="badge badge-train-type">車種</span>
+              </div>
+              <div class="thai text-[18px] font-bold leading-tight text-slate-900 mt-2">ฉันจะขึ้น MRT</div>
+              <div class="thai text-[13px] font-semibold leading-snug text-slate-800 mt-1">ช่วยบอกทางไปสถานีให้หน่อยได้ไหม</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold text-slate-900">我要搭捷運</div>
+                <div class="text-[12px] text-slate-700">請告訴我捷運站怎麼走</div>
+              </div>
+              <div class="text-xl">🚇</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card shadow-sm">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-action"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.18em] text-slate-500 uppercase font-semibold">月台 / ชานชาลา</div>
+                <span class="badge badge-action">動作</span>
+              </div>
+              <div class="thai text-[18px] font-bold leading-tight text-slate-900 mt-2">ชานชาลา</div>
+              <div class="thai text-[13px] font-semibold leading-snug text-slate-800 mt-1">ช่วยบอกฉันว่าต้องไปชานชาลาไหน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold text-slate-900">月台</div>
+                <div class="text-[12px] text-slate-700">請告訴我應該去哪一個月台</div>
+              </div>
+              <div class="text-xl">🛤️</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card shadow-sm">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-action"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.18em] text-slate-500 uppercase font-semibold">車票 / ตั๋วรถไฟ</div>
+                <span class="badge badge-action">動作</span>
+              </div>
+              <div class="thai text-[18px] font-bold leading-tight text-slate-900 mt-2">ตั๋วรถไฟ</div>
+              <div class="thai text-[13px] font-semibold leading-snug text-slate-800 mt-1">ช่วยบอกฉันว่าต้องซื้อตั๋วที่ไหน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold text-slate-900">車票</div>
+                <div class="text-[12px] text-slate-700">請告訴我在哪裡買票</div>
+              </div>
+              <div class="text-xl">🎫</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card shadow-sm">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-action"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.18em] text-slate-500 uppercase font-semibold">轉車 / ต่อรถ</div>
+                <span class="badge badge-action">動作</span>
+              </div>
+              <div class="thai text-[18px] font-bold leading-tight text-slate-900 mt-2">ต่อรถ</div>
+              <div class="thai text-[13px] font-semibold leading-snug text-slate-800 mt-1">ฉันต้องต่อรถไหม</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold text-slate-900">轉車</div>
+                <div class="text-[12px] text-slate-700">請告訴我需不需要轉車</div>
+              </div>
+              <div class="text-xl">🔁</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card shadow-sm">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-action"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.18em] text-slate-500 uppercase font-semibold">出口 / ทางออก</div>
+                <span class="badge badge-action">動作</span>
+              </div>
+              <div class="thai text-[18px] font-bold leading-tight text-slate-900 mt-2">ทางออก</div>
+              <div class="thai text-[13px] font-semibold leading-snug text-slate-800 mt-1">ช่วยบอกฉันว่าควรไปทางออกไหน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold text-slate-900">出口</div>
+                <div class="text-[12px] text-slate-700">請告訴我應該走哪個出口</div>
+              </div>
+              <div class="text-xl">🚪</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card shadow-sm">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-action"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.18em] text-slate-500 uppercase font-semibold">售票處 / จุดขายตั๋ว</div>
+                <span class="badge badge-action">動作</span>
+              </div>
+              <div class="thai text-[18px] font-bold leading-tight text-slate-900 mt-2">จุดขายตั๋ว</div>
+              <div class="thai text-[13px] font-semibold leading-snug text-slate-800 mt-1">ช่วยบอกฉันว่าจุดขายตั๋วอยู่ที่ไหน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold text-slate-900">售票處</div>
+                <div class="text-[12px] text-slate-700">請告訴我售票處在哪裡</div>
+              </div>
+              <div class="text-xl">🏷️</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card shadow-sm">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-action"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.18em] text-slate-500 uppercase font-semibold">這班車有到嗎 / ขบวนนี้ไปถึงไหม</div>
+                <span class="badge badge-action">動作</span>
+              </div>
+              <div class="thai text-[16px] font-bold leading-tight text-slate-900 mt-2">ขบวนนี้ไปถึงไหม</div>
+              <div class="thai text-[13px] font-semibold leading-snug text-slate-800 mt-1">ช่วยดูให้ฉันหน่อยว่าขบวนนี้ไปถึงหรือไม่</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold text-slate-900">這班車有到嗎</div>
+                <div class="text-[12px] text-slate-700">請幫我確認這班車會不會到目的地</div>
+              </div>
+              <div class="text-xl">✅</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </main>
+</body>
+</html>

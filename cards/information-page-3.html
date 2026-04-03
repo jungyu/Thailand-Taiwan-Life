@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>資訊模組｜Page 3（Wi‑Fi／手機／網路）</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @page { size: A4 portrait; margin: 8mm; }
+    :root {
+      --card-w: 90mm; --card-h: 50mm; --gap-x: 6mm; --gap-y: 4mm;
+      --page-w: 210mm; --page-h: 297mm;
+    }
+    html, body {
+      margin: 0; padding: 0; background: #f5f5f5;
+      -webkit-print-color-adjust: exact; print-color-adjust: exact;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    }
+    .page {
+      width: calc(var(--page-w) - 16mm);
+      min-height: calc(var(--page-h) - 16mm);
+      margin: 0 auto; background: #fff;
+    }
+    .sheet {
+      display: grid;
+      grid-template-columns: repeat(2, var(--card-w));
+      grid-template-rows: repeat(5, var(--card-h));
+      gap: var(--gap-y) var(--gap-x);
+      justify-content: center; align-content: start;
+    }
+    .card {
+      width: var(--card-w); height: var(--card-h);
+      box-sizing: border-box; overflow: hidden;
+      border: 0.3mm solid #cbd5e1; border-radius: 3mm; background: #fff;
+    }
+    .thai { font-family: "Noto Sans Thai", "Tahoma", sans-serif; }
+    .topbar { height: 3mm; }
+    .bar-net { background: #64748b; }      /* 藍灰 */
+    .bar-ask { background: #2563eb; }      /* 深藍 */
+    .badge {
+      border-radius: 999px; padding: 1px 8px;
+      font-size: 10px; line-height: 1.4; font-weight: 700; white-space: nowrap;
+    }
+    .badge-net { background:#e2e8f0; color:#475569; border:1px solid #94a3b8; }
+    .badge-ask { background:#dbeafe; color:#1d4ed8; border:1px solid #93c5fd; }
+
+    .legend-chip {
+      display:inline-flex; align-items:center; gap:6px;
+      font-size:12px; color:#334155; margin-right:12px; margin-bottom:6px;
+    }
+    .legend-dot { width:12px; height:12px; border-radius:999px; display:inline-block; }
+
+    @media print {
+      body { background:#fff; }
+      .page { width:auto; min-height:auto; margin:0; }
+      .no-print { display:none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="no-print max-w-6xl mx-auto px-6 py-5 text-sm text-slate-700">
+    <h1 class="text-2xl font-bold mb-2">資訊模組｜Page 3（Wi‑Fi／手機／網路）</h1>
+    <p class="mb-2">色紙：淡藍。這一頁聚焦在網路、手機、地圖 App、充電與聯絡需求。</p>
+    <div class="mb-2">
+      <span class="legend-chip"><span class="legend-dot" style="background:#64748b"></span>網路／手機</span>
+      <span class="legend-chip"><span class="legend-dot" style="background:#2563eb"></span>求助／確認</span>
+    </div>
+    <p>列印建議：A4 直式、100% 比例、關閉頁首頁尾、開啟背景圖形。</p>
+  </div>
+
+  <main class="page">
+    <section class="sheet">
+
+      <!-- 1 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-net"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">我沒有網路 / ฉันไม่มีอินเทอร์เน็ต</div>
+                <span class="badge badge-net">網路</span>
+              </div>
+              <div class="thai text-[16px] font-bold mt-2">ฉันไม่มีอินเทอร์เน็ต</div>
+              <div class="thai text-[13px] mt-1">ช่วยฉันหน่อยได้ไหม</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">我沒有網路</div><div class="text-[12px]">請幫我處理上網問題</div></div>
+              <div class="text-xl">📵</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-net"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">哪裡有 Wi‑Fi / ที่ไหนมี Wi‑Fi</div>
+                <span class="badge badge-net">網路</span>
+              </div>
+              <div class="thai text-[17px] font-bold mt-2">ที่ไหนมี Wi‑Fi</div>
+              <div class="thai text-[13px] mt-1">ช่วยบอกฉันหน่อยว่าที่ไหนมี Wi‑Fi</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">哪裡有 Wi‑Fi</div><div class="text-[12px]">請告訴我可以上網的地方</div></div>
+              <div class="text-xl">📶</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-net"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.08em] text-slate-500 uppercase font-semibold">可以幫我連 Wi‑Fi 嗎 / ช่วยต่อ Wi‑Fi ให้ฉันได้ไหม</div>
+                <span class="badge badge-net">網路</span>
+              </div>
+              <div class="thai text-[15px] font-bold mt-2">ช่วยต่อ Wi‑Fi ให้ฉันได้ไหม</div>
+              <div class="thai text-[13px] mt-1">ช่วยเชื่อมต่อ Wi‑Fi ให้ฉันหน่อย</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">可以幫我連 Wi‑Fi 嗎</div><div class="text-[12px]">請幫我連接 Wi‑Fi</div></div>
+              <div class="text-xl">🔗</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-net"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">手機沒訊號 / โทรศัพท์ไม่มีสัญญาณ</div>
+                <span class="badge badge-net">手機</span>
+              </div>
+              <div class="thai text-[16px] font-bold mt-2">โทรศัพท์ไม่มีสัญญาณ</div>
+              <div class="thai text-[13px] mt-1">ช่วยดูให้หน่อยว่าทำไมไม่มีสัญญาณ</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">手機沒訊號</div><div class="text-[12px]">請幫我看手機訊號</div></div>
+              <div class="text-xl">📡</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-net"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.08em] text-slate-500 uppercase font-semibold">可以借我熱點嗎 / ขอยืมฮอตสปอตได้ไหม</div>
+                <span class="badge badge-net">網路</span>
+              </div>
+              <div class="thai text-[16px] font-bold mt-2">ขอยืมฮอตสปอตได้ไหม</div>
+              <div class="thai text-[13px] mt-1">ช่วยแชร์อินเทอร์เน็ตให้ฉันชั่วคราวได้ไหม</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">可以借我熱點嗎</div><div class="text-[12px]">可以暫時分享網路給我嗎</div></div>
+              <div class="text-xl">📲</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-ask"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">我想打電話 / ฉันอยากโทรศัพท์</div>
+                <span class="badge badge-ask">求助</span>
+              </div>
+              <div class="thai text-[17px] font-bold mt-2">ฉันอยากโทรศัพท์</div>
+              <div class="thai text-[13px] mt-1">ช่วยฉันโทรหาคนนี้หน่อยได้ไหม</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">我想打電話</div><div class="text-[12px]">請幫我撥電話</div></div>
+              <div class="text-xl">📞</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 7 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-net"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.06em] text-slate-500 uppercase font-semibold">可以幫我看 Google Maps 嗎 / ช่วยดู Google Maps ให้หน่อยได้ไหม</div>
+                <span class="badge badge-net">地圖App</span>
+              </div>
+              <div class="thai text-[14px] font-bold mt-2">ช่วยดู Google Maps ให้หน่อยได้ไหม</div>
+              <div class="thai text-[13px] mt-1">ช่วยดูเส้นทางใน Google Maps ให้ฉันหน่อย</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[14px] font-semibold">可以幫我看 Google Maps 嗎</div><div class="text-[12px]">請幫我看地圖路線</div></div>
+              <div class="text-xl">🗺️</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 8 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-net"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.08em] text-slate-500 uppercase font-semibold">可以幫我看手機嗎 / ช่วยดูโทรศัพท์ให้หน่อยได้ไหม</div>
+                <span class="badge badge-net">手機</span>
+              </div>
+              <div class="thai text-[15px] font-bold mt-2">ช่วยดูโทรศัพท์ให้หน่อยได้ไหม</div>
+              <div class="thai text-[13px] mt-1">ช่วยดูข้อมูลหรือหน้าจอในโทรศัพท์ของฉัน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">可以幫我看手機嗎</div><div class="text-[12px]">請幫我看一下手機畫面</div></div>
+              <div class="text-xl">📱</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 9 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-net"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.10em] text-slate-500 uppercase font-semibold">這裡可以充電嗎 / ที่นี่ชาร์จไฟได้ไหม</div>
+                <span class="badge badge-net">電力</span>
+              </div>
+              <div class="thai text-[16px] font-bold mt-2">ที่นี่ชาร์จไฟได้ไหม</div>
+              <div class="thai text-[13px] mt-1">ฉันสามารถชาร์จโทรศัพท์ที่นี่ได้ไหม</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">這裡可以充電嗎</div><div class="text-[12px]">請問這裡能充電嗎</div></div>
+              <div class="text-xl">🔌</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 10 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-net"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.10em] text-slate-500 uppercase font-semibold">充電的地方在哪裡 / ที่ชาร์จไฟอยู่ที่ไหน</div>
+                <span class="badge badge-net">電力</span>
+              </div>
+              <div class="thai text-[16px] font-bold mt-2">ที่ชาร์จไฟอยู่ที่ไหน</div>
+              <div class="thai text-[13px] mt-1">ช่วยบอกฉันว่าจุดชาร์จไฟอยู่ที่ไหน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">充電的地方在哪裡</div><div class="text-[12px]">請告訴我哪裡可以充電</div></div>
+              <div class="text-xl">🔋</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </main>
+</body>
+</html>

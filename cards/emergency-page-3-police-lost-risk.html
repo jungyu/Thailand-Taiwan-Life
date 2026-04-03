@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>緊急模組｜Page 3（警察 + 遺失 + 風險）</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @page { size: A4 portrait; margin: 8mm; }
+    :root {
+      --card-w: 90mm; --card-h: 50mm; --gap-x: 6mm; --gap-y: 4mm;
+      --page-w: 210mm; --page-h: 297mm;
+    }
+    html, body {
+      margin: 0; padding: 0; background: #f5f5f5;
+      -webkit-print-color-adjust: exact; print-color-adjust: exact;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    }
+    .page {
+      width: calc(var(--page-w) - 16mm);
+      min-height: calc(var(--page-h) - 16mm);
+      margin: 0 auto; background: #fff;
+    }
+    .sheet {
+      display: grid;
+      grid-template-columns: repeat(2, var(--card-w));
+      grid-template-rows: repeat(5, var(--card-h));
+      gap: var(--gap-y) var(--gap-x);
+      justify-content: center; align-content: start;
+    }
+    .card {
+      width: var(--card-w); height: var(--card-h);
+      box-sizing: border-box; overflow: hidden;
+      border: 0.3mm solid #d1d5db; border-radius: 3mm; background: #fff;
+    }
+    .thai { font-family: "Noto Sans Thai", "Tahoma", sans-serif; }
+
+    .topbar { height: 3mm; }
+    .bar-police { background: #c026d3; }   /* 紫紅：警察 */
+    .bar-lost { background: #a855f7; }     /* 粉紫：遺失 */
+    .bar-risk { background: #dc2626; }     /* 深紅：危險 */
+
+    .badge {
+      border-radius: 999px; padding: 1px 8px;
+      font-size: 10px; line-height: 1.4; font-weight: 700; white-space: nowrap;
+    }
+    .badge-police { background:#f5d0fe; color:#a21caf; border:1px solid #e879f9; }
+    .badge-lost { background:#ede9fe; color:#7c3aed; border:1px solid #c4b5fd; }
+    .badge-risk { background:#fee2e2; color:#b91c1c; border:1px solid #fca5a5; }
+
+    .legend-chip {
+      display:inline-flex; align-items:center; gap:6px;
+      font-size:12px; color:#334155; margin-right:12px; margin-bottom:6px;
+    }
+    .legend-dot { width:12px; height:12px; border-radius:999px; display:inline-block; }
+
+    @media print {
+      body { background:#fff; }
+      .page { width:auto; min-height:auto; margin:0; }
+      .no-print { display:none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="no-print max-w-6xl mx-auto px-6 py-5 text-sm text-slate-700">
+    <h1 class="text-2xl font-bold mb-2">緊急模組｜Page 3（警察 + 遺失 + 風險）</h1>
+    <p class="mb-2">色紙：淡粉。這一頁處理報警、遺失證件或財物，以及人身風險情境。</p>
+    <div class="mb-2">
+      <span class="legend-chip"><span class="legend-dot" style="background:#c026d3"></span>警察</span>
+      <span class="legend-chip"><span class="legend-dot" style="background:#a855f7"></span>遺失</span>
+      <span class="legend-chip"><span class="legend-dot" style="background:#dc2626"></span>危險</span>
+    </div>
+    <p>列印建議：A4 直式、100% 比例、關閉頁首頁尾、開啟背景圖形。</p>
+  </div>
+
+  <main class="page">
+    <section class="sheet">
+
+      <!-- 1 請幫我找警察 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-police"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.10em] text-slate-500 uppercase font-semibold">請幫我找警察 / ช่วยหาตำรวจให้ฉันหน่อย</div>
+                <span class="badge badge-police">警察</span>
+              </div>
+              <div class="thai text-[15px] font-bold mt-2">ช่วยหาตำรวจให้ฉันหน่อย</div>
+              <div class="thai text-[13px] mt-1">ฉันต้องการความช่วยเหลือจากตำรวจ</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">請幫我找警察</div><div class="text-[12px]">請帶我去找警察</div></div>
+              <div class="text-xl">👮</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2 我要報警 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-police"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">我要報警 / ฉันต้องการแจ้งตำรวจ</div>
+                <span class="badge badge-police">警察</span>
+              </div>
+              <div class="thai text-[16px] font-bold mt-2">ฉันต้องการแจ้งตำรวจ</div>
+              <div class="thai text-[13px] mt-1">ช่วยฉันแจ้งเหตุหรือพาไปสถานีตำรวจ</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">我要報警</div><div class="text-[12px]">請幫我聯絡警察</div></div>
+              <div class="text-xl">🚓</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3 我的東西不見了 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-lost"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.10em] text-slate-500 uppercase font-semibold">我的東西不見了 / ของของฉันหายไป</div>
+                <span class="badge badge-lost">遺失</span>
+              </div>
+              <div class="thai text-[17px] font-bold mt-2">ของของฉันหายไป</div>
+              <div class="thai text-[13px] mt-1">ฉันหาของไม่เจอ ช่วยฉันหน่อย</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">我的東西不見了</div><div class="text-[12px]">請幫我找遺失物</div></div>
+              <div class="text-xl">📦</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4 我的錢包不見了 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-lost"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.08em] text-slate-500 uppercase font-semibold">我的錢包不見了 / กระเป๋าเงินของฉันหาย</div>
+                <span class="badge badge-lost">遺失</span>
+              </div>
+              <div class="thai text-[16px] font-bold mt-2">กระเป๋าเงินของฉันหาย</div>
+              <div class="thai text-[13px] mt-1">ฉันทำกระเป๋าเงินหายหรือถูกขโมย</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">我的錢包不見了</div><div class="text-[12px]">請幫我找錢包或報警</div></div>
+              <div class="text-xl">👛</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5 我的手機不見了 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-lost"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.08em] text-slate-500 uppercase font-semibold">我的手機不見了 / โทรศัพท์ของฉันหาย</div>
+                <span class="badge badge-lost">遺失</span>
+              </div>
+              <div class="thai text-[17px] font-bold mt-2">โทรศัพท์ของฉันหาย</div>
+              <div class="thai text-[13px] mt-1">ฉันหาโทรศัพท์ไม่เจอ ช่วยฉันหน่อย</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">我的手機不見了</div><div class="text-[12px]">請幫我找手機</div></div>
+              <div class="text-xl">📱</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6 我的護照不見了 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-lost"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.08em] text-slate-500 uppercase font-semibold">我的護照不見了 / พาสปอร์ตของฉันหาย</div>
+                <span class="badge badge-lost">遺失</span>
+              </div>
+              <div class="thai text-[17px] font-bold mt-2">พาสปอร์ตของฉันหาย</div>
+              <div class="thai text-[13px] mt-1">ฉันทำพาสปอร์ตหาย ช่วยฉันด้วย</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">我的護照不見了</div><div class="text-[12px]">請幫我找警察或相關單位</div></div>
+              <div class="text-xl">🛂</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 7 我迷路了 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-risk"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">我迷路了 / ฉันหลงทาง</div>
+                <span class="badge badge-risk">危險</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">ฉันหลงทาง</div>
+              <div class="thai text-[13px] mt-1">ฉันไม่รู้ว่าฉันอยู่ที่ไหน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">我迷路了</div><div class="text-[12px]">請幫我找安全的方向</div></div>
+              <div class="text-xl">📍</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 8 我有危險 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-risk"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">我有危險 / ฉันมีอันตราย</div>
+                <span class="badge badge-risk">危險</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">ฉันมีอันตราย</div>
+              <div class="thai text-[13px] mt-1">ฉันกำลังอยู่ในสถานการณ์ไม่ปลอดภัย</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">我有危險</div><div class="text-[12px]">請立刻幫我離開這裡</div></div>
+              <div class="text-xl">⚠️</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 9 有人欺負我 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-risk"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.10em] text-slate-500 uppercase font-semibold">有人欺負我 / มีคนรังแกฉัน</div>
+                <span class="badge badge-risk">危險</span>
+              </div>
+              <div class="thai text-[17px] font-bold mt-2">มีคนรังแกฉัน</div>
+              <div class="thai text-[13px] mt-1">ฉันต้องการความช่วยเหลือและความปลอดภัย</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">有人欺負我</div><div class="text-[12px]">請保護我並幫我找警察</div></div>
+              <div class="text-xl">😰</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 10 請帶我去安全的地方 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-risk"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.06em] text-slate-500 uppercase font-semibold">請帶我去安全的地方 / พาฉันไปที่ปลอดภัยหน่อย</div>
+                <span class="badge badge-risk">危險</span>
+              </div>
+              <div class="thai text-[15px] font-bold mt-2">พาฉันไปที่ปลอดภัยหน่อย</div>
+              <div class="thai text-[13px] mt-1">ฉันต้องการออกจากที่นี่ไปยังที่ปลอดภัย</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[14px] font-semibold">請帶我去安全的地方</div><div class="text-[12px]">請帶我離開這裡</div></div>
+              <div class="text-xl">🏃</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </main>
+</body>
+</html>

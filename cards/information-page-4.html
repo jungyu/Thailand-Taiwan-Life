@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>資訊模組｜Page 4（生活設施）</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @page { size: A4 portrait; margin: 8mm; }
+    :root {
+      --card-w: 90mm; --card-h: 50mm; --gap-x: 6mm; --gap-y: 4mm;
+      --page-w: 210mm; --page-h: 297mm;
+    }
+    html, body {
+      margin: 0; padding: 0; background: #f5f5f5;
+      -webkit-print-color-adjust: exact; print-color-adjust: exact;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    }
+    .page {
+      width: calc(var(--page-w) - 16mm);
+      min-height: calc(var(--page-h) - 16mm);
+      margin: 0 auto; background: #fff;
+    }
+    .sheet {
+      display: grid;
+      grid-template-columns: repeat(2, var(--card-w));
+      grid-template-rows: repeat(5, var(--card-h));
+      gap: var(--gap-y) var(--gap-x);
+      justify-content: center; align-content: start;
+    }
+    .card {
+      width: var(--card-w); height: var(--card-h);
+      box-sizing: border-box; overflow: hidden;
+      border: 0.3mm solid #cbd5e1; border-radius: 3mm; background: #fff;
+    }
+    .thai { font-family: "Noto Sans Thai", "Tahoma", sans-serif; }
+    .topbar { height: 3mm; background: #14b8a6; } /* 湖水藍 */
+    .badge {
+      border-radius: 999px; padding: 1px 8px;
+      font-size: 10px; line-height: 1.4; font-weight: 700; white-space: nowrap;
+      background:#ccfbf1; color:#0f766e; border:1px solid #5eead4;
+    }
+    @media print {
+      body { background:#fff; }
+      .page { width:auto; min-height:auto; margin:0; }
+      .no-print { display:none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="no-print max-w-6xl mx-auto px-6 py-5 text-sm text-slate-700">
+    <h1 class="text-2xl font-bold mb-2">資訊模組｜Page 4（生活設施）</h1>
+    <p class="mb-2">色紙：淡藍。此頁聚焦在常見生活設施與站內服務點。</p>
+    <p>列印建議：A4 直式、100% 比例、關閉頁首頁尾、開啟背景圖形。</p>
+  </div>
+
+  <main class="page">
+    <section class="sheet">
+
+      <!-- 1 廁所 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">廁所 / ห้องน้ำ</div>
+                <span class="badge">設施</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">ห้องน้ำ</div>
+              <div class="thai text-[13px] mt-1">ช่วยบอกทางไปห้องน้ำให้ฉันหน่อย</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">廁所</div><div class="text-[12px]">請告訴我廁所在哪裡</div></div>
+              <div class="text-xl">🚻</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2 飲水機 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.10em] text-slate-500 uppercase font-semibold">飲水機 / ตู้กดน้ำดื่ม</div>
+                <span class="badge">設施</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">ตู้กดน้ำดื่ม</div>
+              <div class="thai text-[13px] mt-1">ช่วยบอกฉันว่าจุดน้ำดื่มอยู่ที่ไหน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">飲水機</div><div class="text-[12px]">請告訴我飲水機在哪裡</div></div>
+              <div class="text-xl">🚰</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3 休息區 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.10em] text-slate-500 uppercase font-semibold">休息區 / จุดพักผ่อน</div>
+                <span class="badge">設施</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">จุดพักผ่อน</div>
+              <div class="thai text-[13px] mt-1">ช่วยบอกฉันว่าที่นั่งพักอยู่ที่ไหน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">休息區</div><div class="text-[12px]">請告訴我休息區在哪裡</div></div>
+              <div class="text-xl">🪑</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4 售票機 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.10em] text-slate-500 uppercase font-semibold">售票機 / ตู้ขายตั๋วอัตโนมัติ</div>
+                <span class="badge">設施</span>
+              </div>
+              <div class="thai text-[16px] font-bold mt-2">ตู้ขายตั๋วอัตโนมัติ</div>
+              <div class="thai text-[13px] mt-1">ช่วยบอกฉันว่าตู้ขายตั๋วอยู่ที่ไหน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">售票機</div><div class="text-[12px]">請告訴我售票機在哪裡</div></div>
+              <div class="text-xl">🎟️</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5 服務台 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.10em] text-slate-500 uppercase font-semibold">服務台 / เคาน์เตอร์บริการ</div>
+                <span class="badge">設施</span>
+              </div>
+              <div class="thai text-[17px] font-bold mt-2">เคาน์เตอร์บริการ</div>
+              <div class="thai text-[13px] mt-1">ช่วยบอกฉันว่าบริการลูกค้าอยู่ที่ไหน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">服務台</div><div class="text-[12px]">請告訴我服務台在哪裡</div></div>
+              <div class="text-xl">🧑‍💼</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6 電梯 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">電梯 / ลิฟต์</div>
+                <span class="badge">設施</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">ลิฟต์</div>
+              <div class="thai text-[13px] mt-1">ช่วยบอกฉันว่าลิฟต์อยู่ที่ไหน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">電梯</div><div class="text-[12px]">請告訴我電梯在哪裡</div></div>
+              <div class="text-xl">🛗</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 7 手扶梯 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.10em] text-slate-500 uppercase font-semibold">手扶梯 / บันไดเลื่อน</div>
+                <span class="badge">設施</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">บันไดเลื่อน</div>
+              <div class="thai text-[13px] mt-1">ช่วยบอกฉันว่าบันไดเลื่อนอยู่ที่ไหน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">手扶梯</div><div class="text-[12px]">請告訴我手扶梯在哪裡</div></div>
+              <div class="text-xl">⬆️</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 8 入口 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">入口 / ทางเข้า</div>
+                <span class="badge">環境</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">ทางเข้า</div>
+              <div class="thai text-[13px] mt-1">ช่วยบอกฉันว่าทางเข้าอยู่ที่ไหน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">入口</div><div class="text-[12px]">請告訴我入口在哪裡</div></div>
+              <div class="text-xl">🚶</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 9 出口 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">出口 / ทางออก</div>
+                <span class="badge">環境</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">ทางออก</div>
+              <div class="thai text-[13px] mt-1">ช่วยบอกฉันว่าทางออกอยู่ที่ไหน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">出口</div><div class="text-[12px]">請告訴我出口在哪裡</div></div>
+              <div class="text-xl">🚪</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 10 服務人員 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.10em] text-slate-500 uppercase font-semibold">服務人員 / เจ้าหน้าที่บริการ</div>
+                <span class="badge">設施</span>
+              </div>
+              <div class="thai text-[17px] font-bold mt-2">เจ้าหน้าที่บริการ</div>
+              <div class="thai text-[13px] mt-1">ช่วยบอกฉันว่าฉันจะหาพนักงานได้ที่ไหน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">服務人員</div><div class="text-[12px]">請告訴我哪裡可以找到服務人員</div></div>
+              <div class="text-xl">🙋</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </main>
+</body>
+</html>

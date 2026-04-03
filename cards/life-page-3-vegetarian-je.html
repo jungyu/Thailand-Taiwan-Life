@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>生活模組｜Page 3（素食／เจ）</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @page { size: A4 portrait; margin: 8mm; }
+    :root {
+      --card-w: 90mm; --card-h: 50mm; --gap-x: 6mm; --gap-y: 4mm;
+      --page-w: 210mm; --page-h: 297mm;
+    }
+    html, body {
+      margin: 0; padding: 0; background: #f5f5f5;
+      -webkit-print-color-adjust: exact; print-color-adjust: exact;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    }
+    .page {
+      width: calc(var(--page-w) - 16mm);
+      min-height: calc(var(--page-h) - 16mm);
+      margin: 0 auto; background: #fff;
+    }
+    .sheet {
+      display: grid;
+      grid-template-columns: repeat(2, var(--card-w));
+      grid-template-rows: repeat(5, var(--card-h));
+      gap: var(--gap-y) var(--gap-x);
+      justify-content: center; align-content: start;
+    }
+    .card {
+      width: var(--card-w); height: var(--card-h);
+      box-sizing: border-box; overflow: hidden;
+      border: 0.3mm solid #cbd5e1; border-radius: 3mm; background: #fff;
+    }
+    .thai { font-family: "Noto Sans Thai", "Tahoma", sans-serif; }
+
+    .topbar { height: 3mm; }
+    .bar-veg { background: #15803d; }      /* 深綠：一般素食 */
+    .bar-je { background: #0f766e; }       /* 青綠：เจ */
+    .bar-confirm { background: #3b82f6; }  /* 藍：確認 */
+    .bar-restrict { background: #84cc16; } /* 黃綠：不吃類 */
+
+    .badge {
+      border-radius: 999px; padding: 1px 8px;
+      font-size: 10px; line-height: 1.4; font-weight: 700; white-space: nowrap;
+    }
+    .badge-veg { background:#dcfce7; color:#166534; border:1px solid #86efac; }
+    .badge-je { background:#ccfbf1; color:#115e59; border:1px solid #5eead4; }
+    .badge-confirm { background:#dbeafe; color:#1d4ed8; border:1px solid #93c5fd; }
+    .badge-restrict { background:#ecfccb; color:#4d7c0f; border:1px solid #bef264; }
+
+    .legend-chip {
+      display:inline-flex; align-items:center; gap:6px;
+      font-size:12px; color:#334155; margin-right:12px; margin-bottom:6px;
+    }
+    .legend-dot { width:12px; height:12px; border-radius:999px; display:inline-block; }
+
+    @media print {
+      body { background:#fff; }
+      .page { width:auto; min-height:auto; margin:0; }
+      .no-print { display:none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="no-print max-w-6xl mx-auto px-6 py-5 text-sm text-slate-700">
+    <h1 class="text-2xl font-bold mb-2">生活模組｜Page 3（素食／เจ）</h1>
+    <p class="mb-2">色紙：淺綠。此頁聚焦在一般素食、泰國常用的「เจ」飲食，以及食物限制確認。</p>
+    <div class="mb-2">
+      <span class="legend-chip"><span class="legend-dot" style="background:#15803d"></span>一般素食</span>
+      <span class="legend-chip"><span class="legend-dot" style="background:#0f766e"></span>เจ（泰式齋）</span>
+      <span class="legend-chip"><span class="legend-dot" style="background:#3b82f6"></span>確認</span>
+      <span class="legend-chip"><span class="legend-dot" style="background:#84cc16"></span>不吃類</span>
+    </div>
+    <p>列印建議：A4 直式、100% 比例、關閉頁首頁尾、開啟背景圖形。</p>
+  </div>
+
+  <main class="page">
+    <section class="sheet">
+
+      <!-- 1 我吃素 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-veg"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">我吃素 / ฉันกินมังสวิรัติ</div>
+                <span class="badge badge-veg">素食</span>
+              </div>
+              <div class="thai text-[16px] font-bold mt-2">ฉันกินมังสวิรัติ</div>
+              <div class="thai text-[13px] mt-1">ฉันไม่กินเนื้อสัตว์</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">我吃素</div><div class="text-[12px]">我不吃肉</div></div>
+              <div class="text-xl">🥗</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2 我不吃肉 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-restrict"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">我不吃肉 / ฉันไม่กินเนื้อ</div>
+                <span class="badge badge-restrict">限制</span>
+              </div>
+              <div class="thai text-[17px] font-bold mt-2">ฉันไม่กินเนื้อ</div>
+              <div class="thai text-[13px] mt-1">กรุณาอย่าใส่เนื้อสัตว์</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">我不吃肉</div><div class="text-[12px]">請不要加肉</div></div>
+              <div class="text-xl">🥬</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3 有素食嗎 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-veg"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">有素食嗎 / มีอาหารมังสวิรัติไหม</div>
+                <span class="badge badge-veg">素食</span>
+              </div>
+              <div class="thai text-[16px] font-bold mt-2">มีอาหารมังสวิรัติไหม</div>
+              <div class="thai text-[13px] mt-1">ช่วยแนะนำเมนูมังสวิรัติให้ฉัน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">有素食嗎</div><div class="text-[12px]">請問有素食可以點嗎</div></div>
+              <div class="text-xl">🥦</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4 這裡有素食嗎 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-veg"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.10em] text-slate-500 uppercase font-semibold">這裡有素食嗎 / ที่นี่มีอาหารมังสวิรัติไหม</div>
+                <span class="badge badge-veg">素食</span>
+              </div>
+              <div class="thai text-[15px] font-bold mt-2">ที่นี่มีอาหารมังสวิรัติไหม</div>
+              <div class="thai text-[13px] mt-1">ร้านนี้มีอาหารที่ไม่ใส่เนื้อไหม</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">這裡有素食嗎</div><div class="text-[12px]">這家店有素的嗎</div></div>
+              <div class="text-xl">🏪</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5 這裡有เจ嗎 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-je"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">這裡有เจ嗎 / มีอาหารเจไหม</div>
+                <span class="badge badge-je">เจ</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">มีอาหารเจไหม</div>
+              <div class="thai text-[13px] mt-1">มีอาหารเจแบบไทยหรือไม่</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">這裡有เจ嗎</div><div class="text-[12px]">這裡有泰式齋อาหารเจ嗎</div></div>
+              <div class="text-xl">🟨</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6 這裡是素的嗎 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-confirm"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.10em] text-slate-500 uppercase font-semibold">這裡是素的嗎 / อันนี้เป็นมังสวิรัติไหม</div>
+                <span class="badge badge-confirm">確認</span>
+              </div>
+              <div class="thai text-[15px] font-bold mt-2">อันนี้เป็นมังสวิรัติไหม</div>
+              <div class="thai text-[13px] mt-1">ช่วยยืนยันว่าเมนูนี้ไม่มีเนื้อสัตว์</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">這裡是素的嗎</div><div class="text-[12px]">請幫我確認是不是素的</div></div>
+              <div class="text-xl">✅</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 7 不要魚 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-restrict"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">不要魚 / ไม่เอาปลา</div>
+                <span class="badge badge-restrict">限制</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">ไม่เอาปลา</div>
+              <div class="thai text-[13px] mt-1">กรุณาอย่าใส่ปลา</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">不要魚</div><div class="text-[12px]">請不要加魚</div></div>
+              <div class="text-xl">🐟</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 8 不要蛋 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-restrict"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">不要蛋 / ไม่เอาไข่</div>
+                <span class="badge badge-restrict">限制</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">ไม่เอาไข่</div>
+              <div class="thai text-[13px] mt-1">กรุณาอย่าใส่ไข่</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">不要蛋</div><div class="text-[12px]">請不要加蛋</div></div>
+              <div class="text-xl">🥚</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 9 不要奶 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-restrict"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">不要奶 / ไม่เอานม</div>
+                <span class="badge badge-restrict">限制</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">ไม่เอานม</div>
+              <div class="thai text-[13px] mt-1">กรุณาอย่าใส่นมหรือครีม</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">不要奶</div><div class="text-[12px]">請不要加牛奶或奶製品</div></div>
+              <div class="text-xl">🥛</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 10 可以幫我確認嗎 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-confirm"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.10em] text-slate-500 uppercase font-semibold">可以幫我確認嗎 / ช่วยยืนยันให้ฉันหน่อยได้ไหม</div>
+                <span class="badge badge-confirm">確認</span>
+              </div>
+              <div class="thai text-[15px] font-bold mt-2">ช่วยยืนยันให้ฉันหน่อยได้ไหม</div>
+              <div class="thai text-[13px] mt-1">ช่วยตรวจสอบส่วนผสมหรือเมนูนี้ให้ฉัน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">可以幫我確認嗎</div><div class="text-[12px]">請幫我確認這道可不可以吃</div></div>
+              <div class="text-xl">🔍</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </main>
+</body>
+</html>

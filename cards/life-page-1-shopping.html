@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>生活模組｜Page 1（購物｜活潑標色版）</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @page { size: A4 portrait; margin: 8mm; }
+    :root {
+      --card-w: 90mm; --card-h: 50mm; --gap-x: 6mm; --gap-y: 4mm;
+      --page-w: 210mm; --page-h: 297mm;
+    }
+    html, body {
+      margin: 0; padding: 0; background: #f5f5f5;
+      -webkit-print-color-adjust: exact; print-color-adjust: exact;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    }
+    .page {
+      width: calc(var(--page-w) - 16mm);
+      min-height: calc(var(--page-h) - 16mm);
+      margin: 0 auto; background: #fff;
+    }
+    .sheet {
+      display: grid;
+      grid-template-columns: repeat(2, var(--card-w));
+      grid-template-rows: repeat(5, var(--card-h));
+      gap: var(--gap-y) var(--gap-x);
+      justify-content: center; align-content: start;
+    }
+    .card {
+      width: var(--card-w); height: var(--card-h);
+      box-sizing: border-box; overflow: hidden;
+      border: 0.3mm solid #cbd5e1; border-radius: 3mm; background: #fff;
+    }
+    .thai { font-family: "Noto Sans Thai", "Tahoma", sans-serif; }
+
+    .topbar { height: 3mm; }
+    .bar-price { background: #f59e0b; }      /* 琥珀：價格 */
+    .bar-bargain { background: #ef4444; }    /* 紅：議價 */
+    .bar-choice { background: #22c55e; }     /* 草綠：選購 */
+    .bar-pay { background: #3b82f6; }        /* 藍：付款 */
+    .bar-compare { background: #8b5cf6; }    /* 紫：比較 */
+
+    .badge {
+      border-radius: 999px; padding: 1px 8px;
+      font-size: 10px; line-height: 1.4; font-weight: 700; white-space: nowrap;
+    }
+    .badge-price { background:#fef3c7; color:#b45309; border:1px solid #fcd34d; }
+    .badge-bargain { background:#fee2e2; color:#b91c1c; border:1px solid #fca5a5; }
+    .badge-choice { background:#dcfce7; color:#15803d; border:1px solid #86efac; }
+    .badge-pay { background:#dbeafe; color:#1d4ed8; border:1px solid #93c5fd; }
+    .badge-compare { background:#ede9fe; color:#6d28d9; border:1px solid #c4b5fd; }
+
+    .legend-chip {
+      display:inline-flex; align-items:center; gap:6px;
+      font-size:12px; color:#334155; margin-right:12px; margin-bottom:6px;
+    }
+    .legend-dot {
+      width:12px; height:12px; border-radius:999px; display:inline-block;
+    }
+
+    @media print {
+      body { background:#fff; }
+      .page { width:auto; min-height:auto; margin:0; }
+      .no-print { display:none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="no-print max-w-6xl mx-auto px-6 py-5 text-sm text-slate-700">
+    <h1 class="text-2xl font-bold mb-2">生活模組｜Page 1（購物｜活潑標色版）</h1>
+    <p class="mb-2">色紙：淺綠。這一頁把購物卡依情境分成價格、議價、選購、付款、比較，方便快速抽卡。</p>
+    <div class="mb-2">
+      <span class="legend-chip"><span class="legend-dot" style="background:#f59e0b"></span>價格</span>
+      <span class="legend-chip"><span class="legend-dot" style="background:#ef4444"></span>議價</span>
+      <span class="legend-chip"><span class="legend-dot" style="background:#22c55e"></span>選購</span>
+      <span class="legend-chip"><span class="legend-dot" style="background:#3b82f6"></span>付款</span>
+      <span class="legend-chip"><span class="legend-dot" style="background:#8b5cf6"></span>比較</span>
+    </div>
+    <p>列印建議：A4 直式、100% 比例、關閉頁首頁尾、開啟背景圖形。</p>
+  </div>
+
+  <main class="page">
+    <section class="sheet">
+
+      <!-- 1 這個多少錢 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-price"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">這個多少錢 / อันนี้ราคาเท่าไร</div>
+                <span class="badge badge-price">價格</span>
+              </div>
+              <div class="thai text-[17px] font-bold mt-2">อันนี้ราคาเท่าไร</div>
+              <div class="thai text-[13px] mt-1">ช่วยบอกราคาสินค้านี้ให้ฉันหน่อย</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">這個多少錢</div><div class="text-[12px]">請告訴我價格</div></div>
+              <div class="text-xl">💲</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2 太貴了 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-bargain"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">太貴了 / แพงเกินไป</div>
+                <span class="badge badge-bargain">議價</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">แพงเกินไป</div>
+              <div class="thai text-[13px] mt-1">ราคานี้สูงเกินไปสำหรับฉัน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">太貴了</div><div class="text-[12px]">這個價格太高</div></div>
+              <div class="text-xl">💸</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3 可以便宜一點嗎 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-bargain"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.08em] text-slate-500 uppercase font-semibold">可以便宜一點嗎 / ลดได้ไหม</div>
+                <span class="badge badge-bargain">議價</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">ลดได้ไหม</div>
+              <div class="thai text-[13px] mt-1">ช่วยลดราคาให้ฉันได้ไหม</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">可以便宜一點嗎</div><div class="text-[12px]">可以算便宜一點嗎</div></div>
+              <div class="text-xl">🏷️</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4 我要這個 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-choice"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">我要這個 / ฉันเอาอันนี้</div>
+                <span class="badge badge-choice">選購</span>
+              </div>
+              <div class="thai text-[17px] font-bold mt-2">ฉันเอาอันนี้</div>
+              <div class="thai text-[13px] mt-1">ฉันต้องการซื้ออันนี้</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">我要這個</div><div class="text-[12px]">請幫我拿這個</div></div>
+              <div class="text-xl">🛍️</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5 我不要 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-choice"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">我不要 / ฉันไม่เอา</div>
+                <span class="badge badge-choice">選購</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">ฉันไม่เอา</div>
+              <div class="thai text-[13px] mt-1">ฉันไม่ต้องการสินค้านี้</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">我不要</div><div class="text-[12px]">這個我不要了</div></div>
+              <div class="text-xl">✋</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6 可以刷卡嗎 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-pay"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.10em] text-slate-500 uppercase font-semibold">可以刷卡嗎 / รูดบัตรได้ไหม</div>
+                <span class="badge badge-pay">付款</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">รูดบัตรได้ไหม</div>
+              <div class="thai text-[13px] mt-1">ที่นี่รับบัตรเครดิตหรือไม่</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">可以刷卡嗎</div><div class="text-[12px]">這裡可以刷卡付款嗎</div></div>
+              <div class="text-xl">💳</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 7 可以用現金嗎 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-pay"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.10em] text-slate-500 uppercase font-semibold">可以用現金嗎 / จ่ายเงินสดได้ไหม</div>
+                <span class="badge badge-pay">付款</span>
+              </div>
+              <div class="thai text-[17px] font-bold mt-2">จ่ายเงินสดได้ไหม</div>
+              <div class="thai text-[13px] mt-1">ฉันสามารถจ่ายเป็นเงินสดได้ไหม</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">可以用現金嗎</div><div class="text-[12px]">我可以付現金嗎</div></div>
+              <div class="text-xl">💵</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 8 有沒有其他款 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-choice"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.08em] text-slate-500 uppercase font-semibold">有沒有其他款 / มีแบบอื่นไหม</div>
+                <span class="badge badge-choice">選購</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">มีแบบอื่นไหม</div>
+              <div class="thai text-[13px] mt-1">ช่วยแสดงแบบอื่นให้ฉันดูได้ไหม</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">有沒有其他款</div><div class="text-[12px]">請給我看其他款式</div></div>
+              <div class="text-xl">👕</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 9 有沒有比較便宜的 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-compare"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.06em] text-slate-500 uppercase font-semibold">有沒有比較便宜的 / มีอันที่ถูกกว่านี้ไหม</div>
+                <span class="badge badge-compare">比較</span>
+              </div>
+              <div class="thai text-[16px] font-bold mt-2">มีอันที่ถูกกว่านี้ไหม</div>
+              <div class="thai text-[13px] mt-1">ช่วยแนะนำสินค้าที่ถูกกว่านี้ให้ฉันได้ไหม</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">有沒有比較便宜的</div><div class="text-[12px]">請幫我找便宜一點的</div></div>
+              <div class="text-xl">🪙</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 10 我要結帳 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-pay"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">我要結帳 / ฉันจะจ่ายเงิน</div>
+                <span class="badge badge-pay">付款</span>
+              </div>
+              <div class="thai text-[17px] font-bold mt-2">ฉันจะจ่ายเงิน</div>
+              <div class="thai text-[13px] mt-1">ช่วยพาฉันไปที่จ่ายเงินหรือคิดเงินให้ฉัน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">我要結帳</div><div class="text-[12px]">請幫我結帳</div></div>
+              <div class="text-xl">🧾</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </main>
+</body>
+</html>

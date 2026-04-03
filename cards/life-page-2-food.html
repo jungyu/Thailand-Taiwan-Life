@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>生活模組｜Page 2（飲食）</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @page { size: A4 portrait; margin: 8mm; }
+    :root {
+      --card-w: 90mm; --card-h: 50mm; --gap-x: 6mm; --gap-y: 4mm;
+      --page-w: 210mm; --page-h: 297mm;
+    }
+    html, body {
+      margin: 0; padding: 0; background: #f5f5f5;
+      -webkit-print-color-adjust: exact; print-color-adjust: exact;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    }
+    .page {
+      width: calc(var(--page-w) - 16mm);
+      min-height: calc(var(--page-h) - 16mm);
+      margin: 0 auto; background: #fff;
+    }
+    .sheet {
+      display: grid;
+      grid-template-columns: repeat(2, var(--card-w));
+      grid-template-rows: repeat(5, var(--card-h));
+      gap: var(--gap-y) var(--gap-x);
+      justify-content: center; align-content: start;
+    }
+    .card {
+      width: var(--card-w); height: var(--card-h);
+      box-sizing: border-box; overflow: hidden;
+      border: 0.3mm solid #cbd5e1; border-radius: 3mm; background: #fff;
+    }
+    .thai { font-family: "Noto Sans Thai", "Tahoma", sans-serif; }
+
+    .topbar { height: 3mm; }
+    .bar-basic { background: #22c55e; }   /* 基本需求 */
+    .bar-service { background: #3b82f6; } /* 用餐方式 */
+    .bar-menu { background: #8b5cf6; }    /* 菜單/理解 */
+    .bar-taste { background: #f59e0b; }   /* 口味 */
+
+    .badge {
+      border-radius: 999px; padding: 1px 8px;
+      font-size: 10px; line-height: 1.4; font-weight: 700; white-space: nowrap;
+    }
+    .badge-basic { background:#dcfce7; color:#15803d; border:1px solid #86efac; }
+    .badge-service { background:#dbeafe; color:#1d4ed8; border:1px solid #93c5fd; }
+    .badge-menu { background:#ede9fe; color:#6d28d9; border:1px solid #c4b5fd; }
+    .badge-taste { background:#fef3c7; color:#b45309; border:1px solid #fcd34d; }
+
+    .legend-chip {
+      display:inline-flex; align-items:center; gap:6px;
+      font-size:12px; color:#334155; margin-right:12px; margin-bottom:6px;
+    }
+    .legend-dot { width:12px; height:12px; border-radius:999px; display:inline-block; }
+
+    @media print {
+      body { background:#fff; }
+      .page { width:auto; min-height:auto; margin:0; }
+      .no-print { display:none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="no-print max-w-6xl mx-auto px-6 py-5 text-sm text-slate-700">
+    <h1 class="text-2xl font-bold mb-2">生活模組｜Page 2（飲食）</h1>
+    <p class="mb-2">色紙：淺綠。此頁依泰國使用者習慣調整，不放「不要辣」，改成口味理解與點餐需求。</p>
+    <div class="mb-2">
+      <span class="legend-chip"><span class="legend-dot" style="background:#22c55e"></span>基本需求</span>
+      <span class="legend-chip"><span class="legend-dot" style="background:#3b82f6"></span>用餐方式</span>
+      <span class="legend-chip"><span class="legend-dot" style="background:#8b5cf6"></span>菜單／理解</span>
+      <span class="legend-chip"><span class="legend-dot" style="background:#f59e0b"></span>口味</span>
+    </div>
+    <p>列印建議：A4 直式、100% 比例、關閉頁首頁尾、開啟背景圖形。</p>
+  </div>
+
+  <main class="page">
+    <section class="sheet">
+
+      <!-- 1 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-basic"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">我餓了 / ฉันหิว</div>
+                <span class="badge badge-basic">基本</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">ฉันหิว</div>
+              <div class="thai text-[13px] mt-1">ฉันอยากหาอะไรกินตอนนี้</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">我餓了</div><div class="text-[12px]">我想找東西吃</div></div>
+              <div class="text-xl">🍽️</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-basic"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">我要吃東西 / ฉันอยากกินอะไรสักอย่าง</div>
+                <span class="badge badge-basic">基本</span>
+              </div>
+              <div class="thai text-[16px] font-bold mt-2">ฉันอยากกินอะไรสักอย่าง</div>
+              <div class="thai text-[13px] mt-1">ช่วยแนะนำอาหารให้ฉันได้ไหม</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">我要吃東西</div><div class="text-[12px]">請幫我找吃的</div></div>
+              <div class="text-xl">🍜</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-basic"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">有推薦嗎 / มีอะไรแนะนำไหม</div>
+                <span class="badge badge-basic">基本</span>
+              </div>
+              <div class="thai text-[17px] font-bold mt-2">มีอะไรแนะนำไหม</div>
+              <div class="thai text-[13px] mt-1">ช่วยแนะนำเมนูที่นิยมให้ฉันหน่อย</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">有推薦嗎</div><div class="text-[12px]">請推薦我好吃的</div></div>
+              <div class="text-xl">⭐</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-service"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">我要外帶 / ฉันจะซื้อกลับ</div>
+                <span class="badge badge-service">方式</span>
+              </div>
+              <div class="thai text-[17px] font-bold mt-2">ฉันจะซื้อกลับ</div>
+              <div class="thai text-[13px] mt-1">ช่วยทำเป็นแบบกลับบ้านให้ฉัน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">我要外帶</div><div class="text-[12px]">請幫我打包</div></div>
+              <div class="text-xl">🥡</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-service"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">我要內用 / ฉันจะกินที่นี่</div>
+                <span class="badge badge-service">方式</span>
+              </div>
+              <div class="thai text-[17px] font-bold mt-2">ฉันจะกินที่นี่</div>
+              <div class="thai text-[13px] mt-1">ฉันต้องการนั่งกินที่ร้าน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">我要內用</div><div class="text-[12px]">我要在這裡吃</div></div>
+              <div class="text-xl">🍴</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-menu"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">有菜單嗎 / มีเมนูไหม</div>
+                <span class="badge badge-menu">菜單</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">มีเมนูไหม</div>
+              <div class="thai text-[13px] mt-1">ขอเมนูให้ฉันดูได้ไหม</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">有菜單嗎</div><div class="text-[12px]">請給我菜單</div></div>
+              <div class="text-xl">📋</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 7 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-menu"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">這是什麼 / อันนี้คืออะไร</div>
+                <span class="badge badge-menu">理解</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">อันนี้คืออะไร</div>
+              <div class="thai text-[13px] mt-1">ช่วยอธิบายเมนูนี้ให้ฉันหน่อย</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">這是什麼</div><div class="text-[12px]">請告訴我這道是什麼</div></div>
+              <div class="text-xl">❓</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 8 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-taste"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">這個辣嗎 / อันนี้เผ็ดไหม</div>
+                <span class="badge badge-taste">口味</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">อันนี้เผ็ดไหม</div>
+              <div class="thai text-[13px] mt-1">ช่วยบอกฉันว่าเมนูนี้เผ็ดหรือไม่</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">這個辣嗎</div><div class="text-[12px]">請告訴我辣不辣</div></div>
+              <div class="text-xl">🌶️</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 9 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-taste"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">有甜的嗎 / มีของหวานไหม</div>
+                <span class="badge badge-taste">口味</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">มีของหวานไหม</div>
+              <div class="thai text-[13px] mt-1">ช่วยแนะนำของหวานหรือเมนูหวานให้ฉัน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">有甜的嗎</div><div class="text-[12px]">有甜點或甜的飲料嗎</div></div>
+              <div class="text-xl">🍰</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 10 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-taste"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">有飲料嗎 / มีเครื่องดื่มไหม</div>
+                <span class="badge badge-taste">口味</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">มีเครื่องดื่มไหม</div>
+              <div class="thai text-[13px] mt-1">ช่วยบอกฉันว่ามีเครื่องดื่มอะไรบ้าง</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">有飲料嗎</div><div class="text-[12px]">請給我看飲料選項</div></div>
+              <div class="text-xl">🥤</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>緊急模組｜Page 1（醫療 + 求救）</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @page { size: A4 portrait; margin: 8mm; }
+    :root {
+      --card-w: 90mm; --card-h: 50mm; --gap-x: 6mm; --gap-y: 4mm;
+      --page-w: 210mm; --page-h: 297mm;
+    }
+    html, body {
+      margin: 0; padding: 0; background: #f5f5f5;
+      -webkit-print-color-adjust: exact; print-color-adjust: exact;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    }
+    .page {
+      width: calc(var(--page-w) - 16mm);
+      min-height: calc(var(--page-h) - 16mm);
+      margin: 0 auto; background: #fff;
+    }
+    .sheet {
+      display: grid;
+      grid-template-columns: repeat(2, var(--card-w));
+      grid-template-rows: repeat(5, var(--card-h));
+      gap: var(--gap-y) var(--gap-x);
+      justify-content: center; align-content: start;
+    }
+    .card {
+      width: var(--card-w); height: var(--card-h);
+      box-sizing: border-box; overflow: hidden;
+      border: 0.3mm solid #d1d5db; border-radius: 3mm; background: #fff;
+    }
+    .thai { font-family: "Noto Sans Thai", "Tahoma", sans-serif; }
+
+    .topbar { height: 3mm; }
+    .bar-medical { background: #fb7185; }  /* 紅粉：醫療 */
+    .bar-help { background: #ef4444; }     /* 亮紅：求救 */
+
+    .badge {
+      border-radius: 999px; padding: 1px 8px;
+      font-size: 10px; line-height: 1.4; font-weight: 700; white-space: nowrap;
+    }
+    .badge-medical { background:#ffe4e6; color:#be123c; border:1px solid #fda4af; }
+    .badge-help { background:#fee2e2; color:#b91c1c; border:1px solid #fca5a5; }
+
+    .legend-chip {
+      display:inline-flex; align-items:center; gap:6px;
+      font-size:12px; color:#334155; margin-right:12px; margin-bottom:6px;
+    }
+    .legend-dot { width:12px; height:12px; border-radius:999px; display:inline-block; }
+
+    @media print {
+      body { background:#fff; }
+      .page { width:auto; min-height:auto; margin:0; }
+      .no-print { display:none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="no-print max-w-6xl mx-auto px-6 py-5 text-sm text-slate-700">
+    <h1 class="text-2xl font-bold mb-2">緊急模組｜Page 1（醫療 + 求救）</h1>
+    <p class="mb-2">色紙：淡粉。這一頁先處理最緊急的身體不適、受傷與直接求救情境。</p>
+    <div class="mb-2">
+      <span class="legend-chip"><span class="legend-dot" style="background:#fb7185"></span>醫療</span>
+      <span class="legend-chip"><span class="legend-dot" style="background:#ef4444"></span>求救</span>
+    </div>
+    <p>列印建議：A4 直式、100% 比例、關閉頁首頁尾、開啟背景圖形。</p>
+  </div>
+
+  <main class="page">
+    <section class="sheet">
+
+      <!-- 1 我不舒服 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-medical"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">我不舒服 / ฉันไม่สบาย</div>
+                <span class="badge badge-medical">醫療</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">ฉันไม่สบาย</div>
+              <div class="thai text-[13px] mt-1">ฉันรู้สึกไม่ดี ช่วยฉันหน่อย</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">我不舒服</div><div class="text-[12px]">請幫我找醫生或診所</div></div>
+              <div class="text-xl">🤒</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2 我需要看醫生 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-medical"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.10em] text-slate-500 uppercase font-semibold">我需要看醫生 / ฉันต้องการพบหมอ</div>
+                <span class="badge badge-medical">醫療</span>
+              </div>
+              <div class="thai text-[17px] font-bold mt-2">ฉันต้องการพบหมอ</div>
+              <div class="thai text-[13px] mt-1">ช่วยพาฉันไปพบแพทย์</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">我需要看醫生</div><div class="text-[12px]">請帶我去看醫生</div></div>
+              <div class="text-xl">🩺</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3 請帶我去醫院 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-medical"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.08em] text-slate-500 uppercase font-semibold">請帶我去醫院 / พาฉันไปโรงพยาบาลหน่อย</div>
+                <span class="badge badge-medical">醫療</span>
+              </div>
+              <div class="thai text-[16px] font-bold mt-2">พาฉันไปโรงพยาบาลหน่อย</div>
+              <div class="thai text-[13px] mt-1">ฉันต้องไปโรงพยาบาลตอนนี้</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">請帶我去醫院</div><div class="text-[12px]">請立刻帶我去醫院</div></div>
+              <div class="text-xl">🏥</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4 請幫我叫救護車 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-medical"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.06em] text-slate-500 uppercase font-semibold">請幫我叫救護車 / ช่วยเรียกรถพยาบาลให้ฉัน</div>
+                <span class="badge badge-medical">醫療</span>
+              </div>
+              <div class="thai text-[15px] font-bold mt-2">ช่วยเรียกรถพยาบาลให้ฉัน</div>
+              <div class="thai text-[13px] mt-1">ฉันต้องการรถพยาบาลด่วน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">請幫我叫救護車</div><div class="text-[12px]">我需要救護車</div></div>
+              <div class="text-xl">🚑</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5 我受傷了 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-medical"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">我受傷了 / ฉันบาดเจ็บ</div>
+                <span class="badge badge-medical">醫療</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">ฉันบาดเจ็บ</div>
+              <div class="thai text-[13px] mt-1">ฉันได้รับบาดเจ็บ ช่วยฉันหน่อย</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">我受傷了</div><div class="text-[12px]">請幫我處理傷口</div></div>
+              <div class="text-xl">🩹</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6 我流血了 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-medical"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">我流血了 / ฉันเลือดออก</div>
+                <span class="badge badge-medical">醫療</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">ฉันเลือดออก</div>
+              <div class="thai text-[13px] mt-1">ช่วยฉันที ฉันมีเลือดออก</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">我流血了</div><div class="text-[12px]">請立刻幫我止血</div></div>
+              <div class="text-xl">🩸</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 7 我頭很暈 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-medical"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.10em] text-slate-500 uppercase font-semibold">我頭很暈 / ฉันเวียนหัวมาก</div>
+                <span class="badge badge-medical">醫療</span>
+              </div>
+              <div class="thai text-[17px] font-bold mt-2">ฉันเวียนหัวมาก</div>
+              <div class="thai text-[13px] mt-1">ฉันรู้สึกเวียนหัวและไม่มั่นคง</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[15px] font-semibold">我頭很暈</div><div class="text-[12px]">請幫我坐下休息並找醫生</div></div>
+              <div class="text-xl">😵</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 8 我肚子痛 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-medical"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.10em] text-slate-500 uppercase font-semibold">我肚子痛 / ฉันปวดท้อง</div>
+                <span class="badge badge-medical">醫療</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">ฉันปวดท้อง</div>
+              <div class="thai text-[13px] mt-1">ฉันปวดท้องมาก ช่วยฉันหน่อย</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">我肚子痛</div><div class="text-[12px]">請幫我找醫生或藥</div></div>
+              <div class="text-xl">🤕</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 9 救命 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-help"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">救命 / ช่วยด้วย</div>
+                <span class="badge badge-help">求救</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">ช่วยด้วย</div>
+              <div class="thai text-[13px] mt-1">ฉันมีอันตรายหรือมีเหตุฉุกเฉิน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">救命</div><div class="text-[12px]">請立刻幫我</div></div>
+              <div class="text-xl">🚨</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 10 請幫幫我 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-help"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.10em] text-slate-500 uppercase font-semibold">請幫幫我 / ช่วยฉันด้วย</div>
+                <span class="badge badge-help">求救</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">ช่วยฉันด้วย</div>
+              <div class="thai text-[13px] mt-1">ฉันต้องการความช่วยเหลือเดี๋ยวนี้</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex justify-between gap-3">
+              <div><div class="text-[16px] font-semibold">請幫幫我</div><div class="text-[12px]">我現在需要幫助</div></div>
+              <div class="text-xl">🆘</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>交通模組 v2｜第5頁（車站－中部）</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @page { size: A4 portrait; margin: 8mm; }
+    :root {
+      --card-w: 90mm; --card-h: 50mm; --gap-x: 6mm; --gap-y: 4mm;
+      --page-w: 210mm; --page-h: 297mm;
+    }
+    html, body {
+      margin: 0; padding: 0; background: #f5f5f5;
+      -webkit-print-color-adjust: exact; print-color-adjust: exact;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    }
+    .page {
+      width: calc(var(--page-w) - 16mm);
+      min-height: calc(var(--page-h) - 16mm);
+      margin: 0 auto; background: #fff;
+    }
+    .sheet {
+      display: grid;
+      grid-template-columns: repeat(2, var(--card-w));
+      grid-template-rows: repeat(5, var(--card-h));
+      gap: var(--gap-y) var(--gap-x);
+      justify-content: center; align-content: start;
+    }
+    .card {
+      width: var(--card-w); height: var(--card-h);
+      box-sizing: border-box; overflow: hidden;
+      border: 0.3mm solid #d1d5db; border-radius: 3mm; background: #fff;
+    }
+    .thai { font-family: "Noto Sans Thai", "Tahoma", sans-serif; }
+    .topbar { height: 3mm; background: #10b981; }
+    .badge {
+      border-radius: 999px; padding: 1px 8px;
+      font-size: 10px; line-height: 1.4; font-weight: 700; white-space: nowrap;
+      background: #ecfdf5; color: #047857; border: 1px solid #6ee7b7;
+    }
+    @media print {
+      body { background: #fff; }
+      .page { width: auto; min-height: auto; margin: 0; }
+      .no-print { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="no-print max-w-6xl mx-auto px-6 py-5 text-sm text-slate-700">
+    <h1 class="text-2xl font-bold mb-2">交通模組 v2｜第 5 頁（車站－中部）</h1>
+    <p class="mb-2">色紙：鵝黃。此頁全部為 🟢 車站卡，可與 Page 1～3 的目的地、車種、動作卡組合使用。</p>
+    <p>列印建議：A4 直式、100% 比例、關閉頁首頁尾、開啟背景圖形。</p>
+  </div>
+
+  <main class="page">
+    <section class="sheet">
+
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between">
+                <div class="text-[10px] tracking-[0.18em] text-slate-500 uppercase font-semibold">台中車站 / สถานีไทจง</div>
+                <span class="badge">車站</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">สถานีไทจง</div>
+              <div class="thai text-[13px] mt-1">ฉันจะไปสถานีนี้</div>
+            </div>
+            <div class="pt-2 border-t flex justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold">台中車站</div>
+                <div class="text-[12px]">我要去這個車站</div>
+              </div>
+              <div class="text-xl">🏁</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between">
+                <div class="text-[10px] tracking-[0.18em] text-slate-500 uppercase font-semibold">潭子車站 / สถานีถานจื่อ</div>
+                <span class="badge">車站</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">สถานีถานจื่อ</div>
+              <div class="thai text-[13px] mt-1">ฉันจะไปสถานีนี้</div>
+            </div>
+            <div class="pt-2 border-t flex justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold">潭子車站</div>
+                <div class="text-[12px]">我要去這個車站</div>
+              </div>
+              <div class="text-xl">🏁</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between">
+                <div class="text-[10px] tracking-[0.18em] text-slate-500 uppercase font-semibold">泰安車站 / สถานีไท่อัน</div>
+                <span class="badge">車站</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">สถานีไท่อัน</div>
+              <div class="thai text-[13px] mt-1">ฉันจะไปสถานีนี้</div>
+            </div>
+            <div class="pt-2 border-t flex justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold">泰安車站</div>
+                <div class="text-[12px]">我要去這個車站</div>
+              </div>
+              <div class="text-xl">🏁</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between">
+                <div class="text-[10px] tracking-[0.18em] text-slate-500 uppercase font-semibold">豐原車站 / สถานีเฟิงหยวน</div>
+                <span class="badge">車站</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">สถานีเฟิงหยวน</div>
+              <div class="thai text-[13px] mt-1">ฉันจะไปสถานีนี้</div>
+            </div>
+            <div class="pt-2 border-t flex justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold">豐原車站</div>
+                <div class="text-[12px]">我要去這個車站</div>
+              </div>
+              <div class="text-xl">🏁</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between">
+                <div class="text-[10px] tracking-[0.18em] text-slate-500 uppercase font-semibold">大慶車站 / สถานีต้า-ชิ่ง</div>
+                <span class="badge">車站</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">สถานีต้า-ชิ่ง</div>
+              <div class="thai text-[13px] mt-1">ฉันจะไปสถานีนี้</div>
+            </div>
+            <div class="pt-2 border-t flex justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold">大慶車站</div>
+                <div class="text-[12px]">我要去這個車站</div>
+              </div>
+              <div class="text-xl">🏁</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between">
+                <div class="text-[10px] tracking-[0.18em] text-slate-500 uppercase font-semibold">新烏日站（高鐵台中站） / สถานีซินอู๋รื่อ</div>
+                <span class="badge">車站</span>
+              </div>
+              <div class="thai text-[16px] font-bold mt-2">สถานีซินอู๋รื่อ</div>
+              <div class="thai text-[13px] mt-1">ฉันจะไปสถานีนี้</div>
+            </div>
+            <div class="pt-2 border-t flex justify-between gap-3">
+              <div>
+                <div class="text-[15px] font-semibold">新烏日站（高鐵台中站）</div>
+                <div class="text-[12px]">我要去這個車站</div>
+              </div>
+              <div class="text-xl">🚄</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between">
+                <div class="text-[10px] tracking-[0.18em] text-slate-500 uppercase font-semibold">朝馬轉運站 / สถานีขนส่งเฉาหม่า</div>
+                <span class="badge">車站</span>
+              </div>
+              <div class="thai text-[16px] font-bold mt-2">สถานีขนส่งเฉาหม่า</div>
+              <div class="thai text-[13px] mt-1">ฉันจะไปสถานีนี้</div>
+            </div>
+            <div class="pt-2 border-t flex justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold">朝馬轉運站</div>
+                <div class="text-[12px]">我要去這個車站</div>
+              </div>
+              <div class="text-xl">🚌</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between">
+                <div class="text-[10px] tracking-[0.18em] text-slate-500 uppercase font-semibold">沙鹿車站 / สถานีซาลู่</div>
+                <span class="badge">車站</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">สถานีซาลู่</div>
+              <div class="thai text-[13px] mt-1">ฉันจะไปสถานีนี้</div>
+            </div>
+            <div class="pt-2 border-t flex justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold">沙鹿車站</div>
+                <div class="text-[12px]">我要去這個車站</div>
+              </div>
+              <div class="text-xl">🏁</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between">
+                <div class="text-[10px] tracking-[0.18em] text-slate-500 uppercase font-semibold">彰化車站 / สถานีจางฮว่า</div>
+                <span class="badge">車站</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">สถานีจางฮว่า</div>
+              <div class="thai text-[13px] mt-1">ฉันจะไปสถานีนี้</div>
+            </div>
+            <div class="pt-2 border-t flex justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold">彰化車站</div>
+                <div class="text-[12px]">我要去這個車站</div>
+              </div>
+              <div class="text-xl">🏁</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between">
+                <div class="text-[10px] tracking-[0.18em] text-slate-500 uppercase font-semibold">竹南車站 / สถานีจู๋หนาน</div>
+                <span class="badge">車站</span>
+              </div>
+              <div class="thai text-[18px] font-bold mt-2">สถานีจู๋หนาน</div>
+              <div class="thai text-[13px] mt-1">ฉันจะไปสถานีนี้</div>
+            </div>
+            <div class="pt-2 border-t flex justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold">竹南車站</div>
+                <div class="text-[12px]">我要去這個車站</div>
+              </div>
+              <div class="text-xl">🏁</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </main>
+</body>
+</html>

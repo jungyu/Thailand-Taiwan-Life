@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>資訊模組｜Page 1（問路與位置）</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @page { size: A4 portrait; margin: 8mm; }
+    :root {
+      --card-w: 90mm; --card-h: 50mm; --gap-x: 6mm; --gap-y: 4mm;
+      --page-w: 210mm; --page-h: 297mm;
+    }
+    html, body {
+      margin: 0; padding: 0; background: #f5f5f5;
+      -webkit-print-color-adjust: exact; print-color-adjust: exact;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    }
+    .page {
+      width: calc(var(--page-w) - 16mm);
+      min-height: calc(var(--page-h) - 16mm);
+      margin: 0 auto; background: #fff;
+    }
+    .sheet {
+      display: grid;
+      grid-template-columns: repeat(2, var(--card-w));
+      grid-template-rows: repeat(5, var(--card-h));
+      gap: var(--gap-y) var(--gap-x);
+      justify-content: center; align-content: start;
+    }
+    .card {
+      width: var(--card-w); height: var(--card-h);
+      box-sizing: border-box; overflow: hidden;
+      border: 0.3mm solid #cbd5e1; border-radius: 3mm; background: #fff;
+    }
+    .thai { font-family: "Noto Sans Thai", "Tahoma", sans-serif; }
+    .topbar { height: 3mm; }
+    .bar-ask { background: #2563eb; }      /* 深藍 */
+    .bar-map { background: #06b6d4; }      /* 青藍 */
+    .bar-net { background: #64748b; }      /* 藍灰 */
+    .bar-facility { background: #14b8a6; } /* 湖水藍 */
+
+    .badge {
+      border-radius: 999px; padding: 1px 8px;
+      font-size: 10px; line-height: 1.4; font-weight: 700; white-space: nowrap;
+    }
+    .badge-ask { background:#dbeafe; color:#1d4ed8; border:1px solid #93c5fd; }
+    .badge-map { background:#cffafe; color:#0e7490; border:1px solid #67e8f9; }
+    .badge-net { background:#e2e8f0; color:#475569; border:1px solid #94a3b8; }
+    .badge-facility { background:#ccfbf1; color:#0f766e; border:1px solid #5eead4; }
+
+    .legend-chip {
+      display:inline-flex; align-items:center; gap:6px;
+      font-size:12px; color:#334155; margin-right:12px; margin-bottom:6px;
+    }
+    .legend-dot { width:12px; height:12px; border-radius:999px; display:inline-block; }
+
+    @media print {
+      body { background:#fff; }
+      .page { width:auto; min-height:auto; margin:0; }
+      .no-print { display:none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="no-print max-w-6xl mx-auto px-6 py-5 text-sm text-slate-700">
+    <h1 class="text-2xl font-bold mb-2">資訊模組｜Page 1（問路與位置）</h1>
+    <p class="mb-2">色紙：淡藍。這一頁先做高頻的「問路／地圖／位置／設施」核心卡。</p>
+    <div class="mb-2">
+      <span class="legend-chip"><span class="legend-dot" style="background:#2563eb"></span>問路／求確認</span>
+      <span class="legend-chip"><span class="legend-dot" style="background:#06b6d4"></span>地圖／位置</span>
+      <span class="legend-chip"><span class="legend-dot" style="background:#64748b"></span>網路／手機</span>
+      <span class="legend-chip"><span class="legend-dot" style="background:#14b8a6"></span>設施／環境</span>
+    </div>
+    <p>列印建議：A4 直式、100% 比例、關閉頁首頁尾、開啟背景圖形。</p>
+  </div>
+
+  <main class="page">
+    <section class="sheet">
+
+      <!-- 1 我要去這裡 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-ask"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.15em] text-slate-500 uppercase font-semibold">我要去這裡 / ฉันจะไปที่นี่</div>
+                <span class="badge badge-ask">問路</span>
+              </div>
+              <div class="thai text-[17px] font-bold leading-tight text-slate-900 mt-2">ฉันจะไปที่นี่</div>
+              <div class="thai text-[13px] font-semibold leading-snug text-slate-800 mt-1">ช่วยบอกทางให้ฉันหน่อยได้ไหม</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold text-slate-900">我要去這裡</div>
+                <div class="text-[12px] text-slate-700">請告訴我怎麼走</div>
+              </div>
+              <div class="text-xl">📍</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2 請幫我看地圖 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-map"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.15em] text-slate-500 uppercase font-semibold">請幫我看地圖 / ช่วยดูแผนที่ให้หน่อย</div>
+                <span class="badge badge-map">地圖</span>
+              </div>
+              <div class="thai text-[16px] font-bold leading-tight text-slate-900 mt-2">ช่วยดูแผนที่ให้หน่อย</div>
+              <div class="thai text-[13px] font-semibold leading-snug text-slate-800 mt-1">ช่วยบอกฉันว่าควรไปทางไหน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold text-slate-900">請幫我看地圖</div>
+                <div class="text-[12px] text-slate-700">請幫我確認路線</div>
+              </div>
+              <div class="text-xl">🗺️</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3 這裡是哪裡 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-map"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.15em] text-slate-500 uppercase font-semibold">這裡是哪裡 / ที่นี่คือที่ไหน</div>
+                <span class="badge badge-map">位置</span>
+              </div>
+              <div class="thai text-[17px] font-bold leading-tight text-slate-900 mt-2">ที่นี่คือที่ไหน</div>
+              <div class="thai text-[13px] font-semibold leading-snug text-slate-800 mt-1">ช่วยบอกฉันว่าตอนนี้ฉันอยู่ที่ไหน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold text-slate-900">這裡是哪裡</div>
+                <div class="text-[12px] text-slate-700">請告訴我現在的位置</div>
+              </div>
+              <div class="text-xl">📌</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4 我要怎麼走 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-ask"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.15em] text-slate-500 uppercase font-semibold">我要怎麼走 / ฉันต้องไปอย่างไร</div>
+                <span class="badge badge-ask">問路</span>
+              </div>
+              <div class="thai text-[17px] font-bold leading-tight text-slate-900 mt-2">ฉันต้องไปอย่างไร</div>
+              <div class="thai text-[13px] font-semibold leading-snug text-slate-800 mt-1">ช่วยบอกทางที่ง่ายที่สุดให้ฉัน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold text-slate-900">我要怎麼走</div>
+                <div class="text-[12px] text-slate-700">請告訴我最簡單的路線</div>
+              </div>
+              <div class="text-xl">➡️</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5 這個方向對嗎 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-ask"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.15em] text-slate-500 uppercase font-semibold">這個方向對嗎 / ทางนี้ถูกไหม</div>
+                <span class="badge badge-ask">求確認</span>
+              </div>
+              <div class="thai text-[18px] font-bold leading-tight text-slate-900 mt-2">ทางนี้ถูกไหม</div>
+              <div class="thai text-[13px] font-semibold leading-snug text-slate-800 mt-1">ฉันเดินมาถูกทางไหม</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold text-slate-900">這個方向對嗎</div>
+                <div class="text-[12px] text-slate-700">請幫我確認有沒有走錯</div>
+              </div>
+              <div class="text-xl">🧭</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6 我迷路了 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-ask"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.15em] text-slate-500 uppercase font-semibold">我迷路了 / ฉันหลงทาง</div>
+                <span class="badge badge-ask">求助</span>
+              </div>
+              <div class="thai text-[18px] font-bold leading-tight text-slate-900 mt-2">ฉันหลงทาง</div>
+              <div class="thai text-[13px] font-semibold leading-snug text-slate-800 mt-1">ช่วยฉันหน่อยได้ไหม</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold text-slate-900">我迷路了</div>
+                <div class="text-[12px] text-slate-700">請幫我找正確方向</div>
+              </div>
+              <div class="text-xl">😟</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 7 哪裡有 Wi-Fi -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-net"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.15em] text-slate-500 uppercase font-semibold">哪裡有 Wi-Fi / ที่ไหนมี Wi-Fi</div>
+                <span class="badge badge-net">網路</span>
+              </div>
+              <div class="thai text-[17px] font-bold leading-tight text-slate-900 mt-2">ที่ไหนมี Wi-Fi</div>
+              <div class="thai text-[13px] font-semibold leading-snug text-slate-800 mt-1">ช่วยบอกฉันหน่อยว่าที่ไหนมี Wi-Fi</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold text-slate-900">哪裡有 Wi-Fi</div>
+                <div class="text-[12px] text-slate-700">請告訴我可以上網的地方</div>
+              </div>
+              <div class="text-xl">📶</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 8 可以幫我看手機嗎 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-net"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">可以幫我看手機嗎 / ช่วยดูโทรศัพท์ให้หน่อยได้ไหม</div>
+                <span class="badge badge-net">手機</span>
+              </div>
+              <div class="thai text-[15px] font-bold leading-tight text-slate-900 mt-2">ช่วยดูโทรศัพท์ให้หน่อยได้ไหม</div>
+              <div class="thai text-[13px] font-semibold leading-snug text-slate-800 mt-1">ช่วยดูข้อมูลในโทรศัพท์ของฉันหน่อย</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-[15px] font-semibold text-slate-900">可以幫我看手機嗎</div>
+                <div class="text-[12px] text-slate-700">請幫我看一下手機內容</div>
+              </div>
+              <div class="text-xl">📱</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 9 廁所在哪裡 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-facility"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.15em] text-slate-500 uppercase font-semibold">廁所在哪裡 / ห้องน้ำอยู่ที่ไหน</div>
+                <span class="badge badge-facility">設施</span>
+              </div>
+              <div class="thai text-[17px] font-bold leading-tight text-slate-900 mt-2">ห้องน้ำอยู่ที่ไหน</div>
+              <div class="thai text-[13px] font-semibold leading-snug text-slate-800 mt-1">ช่วยบอกทางไปห้องน้ำให้ฉันหน่อย</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-[16px] font-semibold text-slate-900">廁所在哪裡</div>
+                <div class="text-[12px] text-slate-700">請告訴我最近的廁所</div>
+              </div>
+              <div class="text-xl">🚻</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 10 最近的便利商店 -->
+      <article class="card">
+        <div class="h-full flex flex-col">
+          <div class="topbar bar-facility"></div>
+          <div class="px-4 py-3 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="text-[10px] tracking-[0.12em] text-slate-500 uppercase font-semibold">最近的便利商店 / ร้านสะดวกซื้อที่ใกล้ที่สุด</div>
+                <span class="badge badge-facility">環境</span>
+              </div>
+              <div class="thai text-[15px] font-bold leading-tight text-slate-900 mt-2">ร้านสะดวกซื้อที่ใกล้ที่สุด</div>
+              <div class="thai text-[13px] font-semibold leading-snug text-slate-800 mt-1">ช่วยบอกฉันว่าร้านสะดวกซื้ออยู่ที่ไหน</div>
+            </div>
+            <div class="pt-2 border-t border-slate-200 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-[15px] font-semibold text-slate-900">最近的便利商店</div>
+                <div class="text-[12px] text-slate-700">請告訴我最近的便利商店在哪裡</div>
+              </div>
+              <div class="text-xl">🏪</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </main>
+</body>
+</html>
